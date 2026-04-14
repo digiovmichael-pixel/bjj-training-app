@@ -1,0 +1,10 @@
+[session]
+timeoutSeconds = 3600  # Increased from default to allow longer operations
+runTimeoutSeconds = 1800
+
+[tools]
+exec.host = "host"  # Enable direct host access instead of sandbox
+
+[agents.defaults]
+timeoutSeconds = 1200
+model = "qwen3.5:9b"

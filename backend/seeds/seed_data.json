@@ -1,0 +1,77 @@
+{
+  "positions": [
+    {
+      "name": "Closed Guard",
+      "description": "Feet hooked on opponent's back, controlling from bottom"
+    },
+    {
+      "name": "Open Guard",
+      "description": "Legs controlling position without hooks, more mobility"
+    },
+    {
+      "name": "Side Control",
+      "description": "Opponent flat on ground to your side, dominant position"
+    },
+    {
+      "name": "Mount",
+      "description": "Directly on top of opponent (6 o'clock position)"
+    },
+    {
+      "name": "North South",
+      "description": "Position along same axis, one north (head), one south (feet)"
+    },
+    {
+      "name": "Back Control",
+      "description": "Opponent wrapped around you with Americana control"
+    },
+    {
+      "name": "Half Guard",
+      "description": "One leg trapped against opponent's hip/thigh"
+    },
+    {
+      "name": "De La Rush",
+      "description": "Knee-on-belly from guard side position"
+    },
+    {
+      "name": "Spider Guard",
+      "description": "Long legs hooked in, high mobility bottom position"
+    }
+  ],
+  "techniques_by_position": {
+    "Closed Guard": ["Triangle Choke", "Armbar", "Omoplata", "X-Choke", "Knee Slice", "Americana"],
+    "Open Guard": ["Heel Hook", "Leg Trip", "Scissor Chinlock", "Hip Bump", "Fireman's Carry Escape", "Gogoplata"],
+    "Side Control": ["Kimura", "Underhook Arm Triangle", "Wrist Lock", "Soccer Kick Punch", "Cross Face"],
+    "Mount": ["Rear Naked Choke", "Anaconda Choke", "Heel Hook", "Knee on Belly", "Triangle Choke"],
+    "North South": ["Triangle Choke", "Straight Armbar", "Body Triangle", "Chop Block", "Rear Naked Choke"],
+    "Back Control": ["Rear Naked Choke", " Americana", "Cross Collar Choke", "Gogoplata", "Heel Hook", "Kimura"],
+    "Half Guard": ["X-Choke", "Kimura", "Americana", "Headlock", "Body Triangle", "Knee on Belly"],
+    "De La Rush": ["Triangle Choke", "Rear Naked Choke", "Armbar", "Anaconda Choke"],
+    "Spider Guard": ["Triangle Choke", "Omoplata", "X-Choke", "Knee Cut", "Americana"]
+  },
+  "resources": [
+    {
+      "title": "BJJ Training Essentials",
+      "url": "https://example.com/bjj-essentials",
+      "description": "Beginner to intermediate BJJ fundamentals guide",
+      "resource_type": "article"
+    },
+    {
+      "title": "Advanced Guard Passing",
+      "url": "https://youtube.com/watch?v=abc123",
+      "description": "Comprehensive guard passing techniques from world champions",
+      "resource_type": "video"
+    },
+    {
+      "title": "Sparring Guide for Beginners",
+      "url": "https://example.com/sparring",
+      "description": "How to spar safely and effectively in BJJ",
+      "resource_type": "drill"
+    },
+    {
+      "title": "Knee-on-Belly Fundamentals",
+      "url": "https://youtube.com/watch?v=kob456",
+      "description": "Master the knee-on-belly position and attacks",
+      "resource_type": "video"
+    }
+  ]
+}

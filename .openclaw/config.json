@@ -1,0 +1,14 @@
+{
+  "default": {
+    "model": "ollama/qwen3.5:9b",
+    "timeoutSeconds": 300,
+    "thinking": false,
+    "runtime": "subagent"
+  },
+  "agents": {
+    "docs": {
+      "model": "ollama/qwen3.5:9b",
+      "timeoutSeconds": 300
+    }
+  }
+}

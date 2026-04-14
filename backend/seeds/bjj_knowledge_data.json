@@ -1,0 +1,118 @@
+{
+  "positions": [
+    {
+      "id": 1,
+      "name": "Closed Guard",
+      "description": "Feet hooked on opponent's back, controlling from bottom position",
+      "video_tutorials": ["https://youtube.com/watch?v=example1"],
+      "key_concepts": ["base", "hip displacement", "ankle lock"]
+    },
+    {
+      "id": 2,
+      "name": "Open Guard",
+      "description": "Legs controlling position without hooks, more mobility and versatility",
+      "video_tutorials": ["https://youtube.com/watch?v=example2"],
+      "key_concepts": ["frame", "knee on belly", "swinging guard"]
+    },
+    {
+      "id": 3,
+      "name": "Side Control",
+      "description": "Opponent flat on ground to your side, dominant pressure position",
+      "video_tutorials": ["https://youtube.com/watch?v=example3"],
+      "key_concepts": ["base control", "hip escape", "pressure"]
+    },
+    {
+      "id": 4,
+      "name": "Mount",
+      "description": "Directly on top of opponent (6 o'clock position)",
+      "video_tutorials": ["https://youtube.com/watch?v=example4"],
+      "key_concepts": ["head positioning", "knee placement", "pressure"]
+    },
+    {
+      "id": 5,
+      "name": "North South",
+      "description": "Position along same axis, one north (head), one south (feet)",
+      "video_tutorials": ["https://youtube.com/watch?v=example5"],
+      "key_concepts": ["pressure control", "arm positioning", "hip distance"]
+    },
+    {
+      "id": 6,
+      "name": "Back Control",
+      "description": "Opponent wrapped around you (Americana/sleeper setup)",
+      "video_tutorials": ["https://youtube.com/watch?v=example6"],
+      "key_concepts": ["head control", "arm positioning", "hip squeeze"]
+    },
+    {
+      "id": 7,
+      "name": "Half Guard",
+      "description": "One leg trapped against opponent's hip/thigh",
+      "video_tutorials": ["https://youtube.com/watch?v=example7"],
+      "key_concepts": ["underhook", "overhook", "knee cut"]
+    },
+    {
+      "id": 8,
+      "name": "De La Rush",
+      "description": "Knee-on-belly from guard side position",
+      "video_tutorials": ["https://youtube.com/watch?v=example8"],
+      "key_concepts": ["toreando", "knee placement", "pressure"]
+    },
+    {
+      "id": 9,
+      "name": "Spider Guard",
+      "description": "Long legs hooked in with extended fingers, high mobility",
+      "video_tutorials": ["https://youtube.com/watch?v=example9"],
+      "key_concepts": ["frame control", "knee shield", "passing defense"]
+    }
+  ],
+  "techniques_by_position": {
+    "Closed Guard": [
+      {"name": "Triangle Choke", "difficulty": "intermediate", "type": "submission"},
+      {"name": "Armbar", "difficulty": "beginner", "type": "submission"},
+      {"name": "Omoplata", "difficulty": "intermediate", "type": "submission"},
+      {"name": "X-Choke", "difficulty": "beginner", "type": "submission"},
+      {"name": "Knee Slice", "difficulty": "advanced", "type": "pass"}
+    ],
+    "Open Guard": [
+      {"name": "Heel Hook", "difficulty": "advanced", "type": "leg lock"},
+      {"name": "Leg Trip", "difficulty": "intermediate", "type": "escape"},
+      {"name": "Scissor Chinlock", "difficulty": "beginner", "type": "control"}
+    ],
+    "Side Control": [
+      {"name": "Kimura", "difficulty": "beginner", "type": "arm submission"},
+      {"name": "Underhook Arm Triangle", "difficulty": "intermediate", "type": "submission"},
+      {"name": "Wrist Lock", "difficulty": "advanced", "type": "arm submission"}
+    ],
+    "Mount": [
+      {"name": "Rear Naked Choke", "difficulty": "beginner", "type": "choke"},
+      {"name": "Anaconda Choke", "difficulty": "intermediate", "type": "choke"},
+      {"name": "Triangle Choke", "difficulty": "intermediate", "type": "submission"}
+    ],
+    "Half Guard": [
+      {"name": "X-Choke", "difficulty": "intermediate", "type": "submission"},
+      {"name": "Kimura", "difficulty": "beginner", "type": "arm submission"},
+      {"name": "Americana", "difficulty": "intermediate", "type": "arm submission"}
+    ]
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Guards",
+      "description": "All guard-based positions and techniques"
+    },
+    {
+      "id": 2,
+      "name": "Passes",
+      "description": "Techniques for passing the opponent's guard"
+    },
+    {
+      "id": 3,
+      "name": "Submissions",
+      "description": "Chokes, joint locks, and other finishing techniques"
+    },
+    {
+      "id": 4,
+      "name": "Escapes",
+      "description": "Defensive movements to recover or improve position"
+    }
+  ]
+}
